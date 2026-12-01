@@ -1,0 +1,6 @@
+{
+  "name": "PyPath",
+  "description": "Offline-first interactive Python learning app with a built-in Python compiler, step-by-step logic builder, mistake explainer, and spaced repetition.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

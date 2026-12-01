@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">PyPath</string>
+    <string name="nav_learn">Learn</string>
+    <string name="nav_mistakes">Mistakes</string>
+    <string name="nav_revision">Revision</string>
+    <string name="nav_sandbox">Sandbox</string>
+    <string name="cd_toggle_theme">Toggle dark or light theme</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_run_code">Run Python code</string>
+    <string name="cd_hero_mascot">PyPath learning guide illustration</string>
+    <string name="cd_boss_trophy">Module Boss Test trophy</string>
+    <string name="cd_weekend_boost">Weekend revision study banner</string>
+</resources>
